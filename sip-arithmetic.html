@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIP arithmetic: what ₹5,000 a month really grows into — The Analyst's Notebook</title>
+  <meta name="description" content="The actual numbers behind a ₹5,000 monthly SIP over 10, 20 and 30 years, with a calculator to try your own.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="../index.html">The Analyst's <span>Notebook</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html">Articles</a>
+        <a href="../index.html#topics">Topics</a>
+        <a href="../about.html">About</a>
+        <a href="../index.html#subscribe">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <header class="article-head">
+        <p class="crumbs"><a href="../index.html">Articles</a> / <span class="cat-investing">Investing</span></p>
+        <h1>SIP arithmetic: what ₹5,000 a month really grows into</h1>
+        <p class="standfirst">Compounding is easy to praise and harder to picture. Here are the actual numbers, worked out month by month.</p>
+        <p class="byline">Published <time class="num" datetime="2026-11-28">28 November 2026</time>, 6 minute read</p>
+      </header>
+
+      <article class="prose">
+        <p>A systematic investment plan, or SIP, is simply a standing instruction to put the same amount into a mutual fund every month. Its appeal is discipline: the money leaves your account before you can spend it, and you buy more units when prices are low and fewer when they are high.</p>
+
+        <p>What people rarely see is the arithmetic. So let us take one example and work it through: ₹5,000 every month, at an assumed return of 12% a year.</p>
+
+        <h2>The numbers over three time spans</h2>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Period</th><th class="amt">You put in</th><th class="amt">Growth</th><th class="amt">Final value</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>10 years</td><td class="amt">₹6,00,000</td><td class="amt">₹5,61,695</td><td class="amt">₹11,61,695</td></tr>
+              <tr><td>20 years</td><td class="amt">₹12,00,000</td><td class="amt">₹37,95,740</td><td class="amt">₹49,95,740</td></tr>
+              <tr><td>30 years</td><td class="amt">₹18,00,000</td><td class="amt">₹1,58,49,569</td><td class="amt">₹1,76,49,569</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Look at the middle column. In the first ten years, growth roughly equals what you invested. Between year 20 and year 30 you add only ₹6 lakh more of your own money, yet the final value more than triples. That is compounding: the returns start earning returns of their own.</p>
+
+        <span class="margin-note">the last ten years do most of the work</span>
+
+        <h2>How the figure is calculated</h2>
+        <p>For a SIP paid at the start of each month, the future value is:</p>
+        <blockquote>Final value = P × [ (1 + i)<sup>n</sup> − 1 ] ÷ i × (1 + i)</blockquote>
+        <p>Here <em>P</em> is the monthly amount, <em>i</em> is the monthly rate (12% ÷ 12 = 1%, or 0.01) and <em>n</em> is the number of months. For 20 years, n = 240, and (1.01)<sup>240</sup> comes to about 10.89. Put that in the formula and you get ₹49.96 lakh.</p>
+
+        <h2>The assumption matters more than anything</h2>
+        <p>12% is an assumption, not a promise. Equity returns vary widely from year to year, and some decades are kinder than others. Here is the same 20-year SIP at lower rates:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Assumed return</th><th class="amt">Final value after 20 years</th></tr></thead>
+            <tbody>
+              <tr><td>8% a year</td><td class="amt">₹29,64,736</td></tr>
+              <tr><td>10% a year</td><td class="amt">₹38,28,485</td></tr>
+              <tr><td>12% a year</td><td class="amt">₹49,95,740</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>A difference of four percentage points changes the result by more than ₹20 lakh. When someone shows you a projection, the first question to ask is which rate they assumed, and why.</p>
+
+        <section class="calc" aria-labelledby="calc-title">
+          <h3 id="calc-title">Try your own numbers</h3>
+          <div class="calc-grid">
+            <div><label for="sip-amount">Monthly amount (₹)</label><input id="sip-amount" type="number" min="0" step="500" value="5000" inputmode="numeric"></div>
+            <div><label for="sip-rate">Expected return (% a year)</label><input id="sip-rate" type="number" min="0" max="30" step="0.5" value="12" inputmode="decimal"></div>
+            <div><label for="sip-years">Years</label><input id="sip-years" type="number" min="1" max="50" step="1" value="20" inputmode="numeric"></div>
+          </div>
+          <div class="calc-out" aria-live="polite">
+            <div><span>You put in</span><strong id="out-invested">—</strong></div>
+            <div class="gain"><span>Growth</span><strong id="out-gain">—</strong></div>
+            <div><span>Final value</span><strong id="out-total">—</strong></div>
+          </div>
+        </section>
+
+        <h2>Three things the table leaves out</h2>
+        <ul>
+          <li><strong>Inflation.</strong> ₹50 lakh in twenty years will buy far less than ₹50 lakh today. At 6% inflation, prices roughly triple over twenty years.</li>
+          <li><strong>Costs and taxes.</strong> Fund expense ratios and capital gains tax reduce what you actually keep. Direct plans charge less than regular plans.</li>
+          <li><strong>Behaviour.</strong> The arithmetic only works if you keep paying through bad years. Stopping a SIP during a market fall is the most expensive mistake an investor can make.</li>
+        </ul>
+
+        <p>The lesson is not that SIPs make everyone rich. It is that time does most of the work, and starting five years earlier is worth more than finding a slightly better fund.</p>
+
+        <p class="disclaimer">This article is for education only and is not investment advice. Mutual fund investments are subject to market risks; read all scheme-related documents carefully. Past returns do not guarantee future results.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>© <span class="year num">2026</span> The Analyst's Notebook. Articles are for education only and are not investment advice. Please consult a registered adviser before making financial decisions.</p>
+      <p><a href="../about.html">About the author</a></p>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Analyst's Notebook — notes on finance, investing and banking</title>
+  <meta name="description" content="Plain-spoken notes on personal finance, investing and Indian banking, written by an accountant with over twenty years of experience.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="index.html">The Analyst's <span>Notebook</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Articles</a>
+        <a href="index.html#topics">Topics</a>
+        <a href="about.html">About</a>
+        <a href="index.html#subscribe">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Money, markets and banks, worked out on paper.</h1>
+        <p>Plain-spoken notes on personal finance, investing and Indian banking — with the arithmetic shown, the way an accountant would check it.</p>
+        <span class="margin-note" aria-hidden="true">every figure checked twice</span>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="latest">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="latest">Latest entries</h2>
+          <div class="filters" role="group" aria-label="Filter by topic">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="investing" aria-pressed="false">Investing</button>
+            <button type="button" data-filter="banking" aria-pressed="false">Banking</button>
+            <button type="button" data-filter="personal" aria-pressed="false">Personal finance</button>
+          </div>
+        </div>
+
+        <div class="ledger-head" aria-hidden="true">
+          <span>Date</span><span>Entry</span><span>Topic</span><span>Reading</span>
+        </div>
+
+        <!-- To add a new article: copy one <li class="entry"> block below,
+             put it at the top, and change the date, link, title, summary and topic. -->
+        <ol class="ledger" reversed>
+          <li class="entry" data-cat="investing">
+            <time class="date num" datetime="2026-11-28">28 Nov 2026</time>
+            <div>
+              <h3><a href="posts/sip-arithmetic.html">SIP arithmetic: what ₹5,000 a month really grows into</a></h3>
+              <p>Compounding is easy to praise and harder to picture. Here are the actual numbers over 10, 20 and 30 years, with a calculator to try your own.</p>
+            </div>
+            <span class="cat cat-investing">Investing</span>
+            <span class="time num">6 min</span>
+          </li>
+          <li class="entry" data-cat="banking">
+            <time class="date num" datetime="2026-11-21">21 Nov 2026</time>
+            <div>
+              <h3><a href="posts/reading-bank-results.html">How to read a bank's quarterly results like an accountant</a></h3>
+              <p>Six ratios tell you most of what matters about a bank: NIM, CASA, gross and net NPA, provision coverage and capital adequacy.</p>
+            </div>
+            <span class="cat cat-banking">Banking</span>
+            <span class="time num">8 min</span>
+          </li>
+          <li class="entry" data-cat="personal">
+            <time class="date num" datetime="2026-11-14">14 Nov 2026</time>
+            <div>
+              <h3><a href="posts/household-balance-sheet.html">Draw up a balance sheet for your household</a></h3>
+              <p>Companies close their books every year. A one-page statement of what your family owns and owes is the best financial check-up there is.</p>
+            </div>
+            <span class="cat cat-personal">Personal finance</span>
+            <span class="time num">5 min</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" aria-label="Topics and subscription">
+      <div class="wrap">
+        <div id="topics">
+          <h2>What this notebook covers</h2>
+          <ul class="topics">
+            <li><strong>Investing</strong><span>Mutual funds, SIPs, shares, bonds and how to judge returns honestly.</span></li>
+            <li><strong>Banking</strong><span>Deposits, loans, bank results and what RBI decisions mean for your money.</span></li>
+            <li><strong>Personal finance</strong><span>Budgets, taxes, insurance and planning for retirement, step by step.</span></li>
+          </ul>
+        </div>
+        <div id="subscribe">
+          <h2>Get new entries by email</h2>
+          <p>One email when a new article is published. No spam, and you can unsubscribe any time.</p>
+          <form class="subscribe" novalidate>
+            <label for="sub-email">Your email address</label>
+            <div class="row">
+              <input id="sub-email" type="email" autocomplete="email" placeholder="name@example.com">
+              <button class="btn" type="submit">Subscribe</button>
+            </div>
+            <p class="form-msg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>© <span class="year num">2026</span> The Analyst's Notebook. Articles are for education only and are not investment advice. Please consult a registered adviser before making financial decisions.</p>
+      <p><a href="about.html">About the author</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
